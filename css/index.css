@@ -1,0 +1,31 @@
+:root {
+    --color-text: #1f1f1f;
+}
+
+/* Reset CSS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    width: 100%;
+}
+
+/* / Reset CSS */
+
+/* Components */
+
+.btn {
+    padding: 10px 32px;
+    border-radius: 38px;
+    background-color: var(--color-text);
+    color: white;
+}
+
+.btn--green {
+    background-color: rgb(0, 255, 0);
+    color:black;
+}
